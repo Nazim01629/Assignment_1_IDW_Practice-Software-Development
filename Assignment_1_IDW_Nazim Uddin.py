@@ -1,5 +1,5 @@
 # I developed and tested each section separately
-# code block in JupyterLab to understand the logic and check for errors.
+# in code block in JupyterLab to understand the logic and check for errors.
 # After testing each section, I combined them into a single code block
 # to complete the IDW interpolation function.
 
